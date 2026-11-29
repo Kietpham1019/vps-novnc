@@ -1,9 +1,9 @@
 =======================================================
 noVNC INFO - DucThang x TrueHieu Edition
 =======================================================
-URL       : https://purse-acoustic-piece-pairs.trycloudflare.com/vnc.html
+URL       : https://nuke-mortality-retain-horse.trycloudflare.com/vnc.html
 Password  : hieudz
 Host      : trycloudflare
 Protocol  : noVNC over Cloudflared
-Created   : 2026-11-29 13:55:31
+Created   : 2026-11-29 22:01:17
 =======================================================
